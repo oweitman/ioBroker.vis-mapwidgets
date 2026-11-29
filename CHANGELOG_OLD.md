@@ -1,8 +1,13 @@
 # Older changes
+## 0.3.0 (2026-08-05)
+
+- Added an independent automatic, light, or dark map color scheme to the Map
+  Leaflet and Location Timeline widgets.
+
+
 ## 0.2.5 (2026-08-04)
 
 - The dark theme has been adjusted to make the dialog easier to read.
-
 
 ## 0.2.4 (2026-08-04)
 

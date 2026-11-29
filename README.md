@@ -659,10 +659,10 @@ Waits for a global variable (or a nested property of `window`) to become availab
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 1.0.0 (2026-11-29)
 
 - improve documentation and timeline picture
+- update packages
 
 ### 0.3.4 (2026-09-16)
 
@@ -679,11 +679,6 @@ Waits for a global variable (or a nested property of `window`) to become availab
 ### 0.3.1 (2026-08-09)
 
 - fix review problems
-
-### 0.3.0 (2026-08-05)
-
-- Added an independent automatic, light, or dark map color scheme to the Map
-  Leaflet and Location Timeline widgets.
 
 Older entries are in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 

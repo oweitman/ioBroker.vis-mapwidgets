@@ -1,6 +1,6 @@
 {
   "name": "iobroker.vis-mapwidgets",
-  "version": "0.3.4",
+  "version": "1.0.0",
   "description": "mapwidgets",
   "main": "",
   "author": {
@@ -30,7 +30,7 @@
     "@alcalzone/release-script-plugin-manual-review": "^5.2.0",
     "@iobroker/adapter-dev": "^1.5.0",
     "@iobroker/eslint-config": "^2.3.4",
-    "@iobroker/testing": "^5.3.0",
+    "@iobroker/testing": "^6.3.4",
     "@playwright/test": "^1.65.1",
     "@tsconfig/node22": "^22.0.7",
     "@types/node": "^22.20.5",
@@ -66,8 +66,9 @@
     "dev:run": "dev-server run",
     "dev:watch": "dev-server watch --noStart",
     "dev:watchvis1widgets": "npm run watch --prefix widgets",
+    "npm": "npm i && npm i --prefix widgets",
     "npmci": "npm ci && npm ci --prefix widgets",
-    "repochecker": "npx @iobroker/repochecker https://github.com/oweitman/ioBroker.vis-mapwidgets --local --noinfo",
+    "repochecker": "npx @iobroker/repochecker https://github.com/oweitman/ioBroker.vis-mapwidgets --local --env=../iobroker.env",
     "translate": "translate-adapter",
     "translate-widgets": "node ./bin/translate.js --source widgets/mapwidgets/myi18n/en.json --format single",
     "translate-widgets-notranslate": "node ./bin/translate.js --source widgets/mapwidgets/myi18n/en.json --format single --notranslate",

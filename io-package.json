@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-mapwidgets",
-    "version": "0.3.4",
+    "version": "1.0.0",
     "news": {
+      "1.0.0": {
+        "en": "improve documentation and timeline picture\nupdate packages",
+        "de": "Dokumentation und Zeitplan verbessern\nPakete updaten",
+        "ru": "улучшить документацию и графику сроков\nпакеты обновлений",
+        "pt": "melhorar a documentação e o cronograma\natualizar pacotes",
+        "nl": "documentatie en tijdlijnbeeld verbeteren\npakketten bijwerken",
+        "fr": "améliorer la documentation et la chronologie\npacks de mise à jour",
+        "it": "migliorare la documentazione e le tempistiche\nupdate pack",
+        "es": "mejorar la documentación y el cronograma\nactualizar paquetes",
+        "pl": "poprawa dokumentacji i obrazu osi czasu\naktualizuj pakiety",
+        "uk": "покращити документацію та зображення часової шкали\nоновлення пакетів",
+        "zh-cn": "改进文档和时间表图片\n更新软件包"
+      },
       "0.3.4": {
         "en": "Add dialog CSS rules only if they are missing.",
         "de": "Füge Dialog-CSS-Regeln nur hinzu, wenn sie fehlen.",
@@ -80,19 +93,6 @@
         "pl": "Aby ułatwić czytanie dialogów, zmieniono ciemny motyw.",
         "uk": "Темну тему було налаштовано, щоб діалоги було легше читати.",
         "zh-cn": "已调整深色主题，使对话框更易于阅读。"
-      },
-      "0.2.4": {
-        "en": "fix tests\nfix last segment handling",
-        "de": "Fixtests\nFehler bei der Verarbeitung des letzten Segments",
-        "ru": "исправить тесты\nисправлена обработка последнего сегмента",
-        "pt": "corrigir testes\ncorrigir o tratamento do último segmento",
-        "nl": "fix tests\nCorrectie van de afhandeling van het laatste segment",
-        "fr": "tests de correction\ncorrection de la gestion du dernier segment",
-        "it": "test di correzione\ncorrezione gestione ultimo segmento",
-        "es": "pruebas de corrección\nCorregir el manejo del último segmento",
-        "pl": "naprawić testy\nnapraw obsługę ostatniego segmentu",
-        "uk": "виправити тести\nвиправити обробку останнього сегмента",
-        "zh-cn": "修复测试\n修复最后一个片段的处理"
       }
     },
     "titleLang": {

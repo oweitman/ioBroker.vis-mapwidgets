@@ -1,6 +1,6 @@
 {
     "name": "mapwidgets-vis1-widget",
-    "version": "0.3.4",
+    "version": "1.0.0",
     "main": "mapwidgets/dist/bundle.js",
     "watch": {
         "build": "mapwidgets/**/js/*.js"
@@ -15,12 +15,13 @@
     "license": "MIT",
     "description": "",
     "devDependencies": {
-        "npm-watch": "^0.13.0",
         "deep-object-diff": "^1.1.9",
         "leaflet": "^1.9.4",
+        "npm-watch": "^0.13.0",
         "object-hash": "^3.0.0"
     },
     "dependencies": {
-        "ajv": "^8.20.0"
+        "ajv": "^8.20.0",
+        "iobroker.vis-mapwidgets": "file:.."
     }
 }
