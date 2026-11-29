@@ -12,11 +12,18 @@
 
 ## mapwidgets adapter for ioBroker
 
-With this adapter, you can display various elements on a map using the
-Leaflet widget.
-These elements can be configured using a JSON data structure.
+This adapter allows you to display various elements on a map using the Leaflet widget.
+These elements can be configured via a JSON data structure.
+
+The adapter currently offers 2 widgets.
+
+### Leaflet widget
+
+The Leaflet widget enables the display of various elements on a map.
+These elements can be configured via a JSON data structure.
 
 ![Complete Test picture](./example/ExampleCompleteTest/ExampleCompleteTest.png)
+
 **Example from the complete Test Example**
 
 Currently, the following elements are supported:
@@ -36,6 +43,14 @@ For use cases see the [examples](./example/example.md)
 Additional features can be added upon request,
 depending on their relevance and feasibility.
 
+### Location Timeline widget
+
+The Timeline widget can be used to visualize the route taken on a given day based
+on historical GPS coordinates. Through optional reverse geocoding, the
+corresponding locations can be determined from these positions.
+
+![Timeline widget](./example/LocationTimeline/ExampleTimeline.png)
+
 ## Configuration
 
 The adapter itself does not have any configuration options.
@@ -47,6 +62,7 @@ The configuration of the widget is described below.
 The following widgets actually exists
 
 - [`Map Leaflet`](#map-leaflet) - Displays map data using the Leaflet library <https://leafletjs.com/>.
+- [`Location Timeline`](#location-timeline) - Shows daily location history.
 
 ### Map Leaflet
 
@@ -643,6 +659,11 @@ Waits for a global variable (or a nested property of `window`) to become availab
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+
+- improve documentation and timeline picture
+
 ### 0.3.4 (2026-09-16)
 
 - Add dialog CSS rules only if they are missing.

@@ -16,7 +16,7 @@ const CONFIG = {
     targetId: '0_userdata.0.timeline.exampleTrack',
 
     // Local time of the ioBroker host. Add Z or an offset for an explicit zone.
-    startTime: '2026-07-31T07:30:00',
+    startTime: '2026-11-29T07:30:00',
 
     // Stationary samples may contain a few metres of realistic GPS drift.
     staySampleIntervalMinutes: 5,
@@ -155,9 +155,7 @@ function buildTrack() {
     TRACK.forEach(segment => {
         const durationMs = segment.durationMinutes * MINUTE_MS;
         const intervalMinutes =
-            segment.type === 'stay'
-                ? CONFIG.staySampleIntervalMinutes
-                : CONFIG.moveSampleIntervalMinutes;
+            segment.type === 'stay' ? CONFIG.staySampleIntervalMinutes : CONFIG.moveSampleIntervalMinutes;
         const sampleCount = Math.max(1, Math.ceil(segment.durationMinutes / intervalMinutes));
 
         if (segment.type === 'stay') {
@@ -207,10 +205,7 @@ function storeExampleTrack() {
                 return;
             }
 
-            log(
-                `Example track processed successfully (${result?.successCount ?? states.length} positions).`,
-                'info',
-            );
+            log(`Example track processed successfully (${result?.successCount ?? states.length} positions).`, 'info');
 
             if (CONFIG.updateCurrentState) {
                 setState(CONFIG.targetId, states[states.length - 1].val, true);
